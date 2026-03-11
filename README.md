@@ -48,9 +48,8 @@ It was developed for the **Design and Analysis of Algorithms (ECOI2207)** course
 ├── CMakeLists.txt                         # Arquivo de configuração de compilação
 ├── Technical_Report.pdf                   # Relatório técnico e metodologia (IEEE)
 └── README.md                              # Este arquivo
-
+```
 ---
-
 Desenvolvido por [Iago Vieira Vilela](https://github.com/Iago-VVilela)
 
 
